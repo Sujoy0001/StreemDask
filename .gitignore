@@ -1,0 +1,19 @@
+# .NET build output
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio workspace files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Logs and test results
+[Ll]ogs/
+[Tt]est[Rr]esults/
+
+# Published and packaged builds
+[Aa]rtifacts/
+[Pp]ublish/
+[Rr]elease/
