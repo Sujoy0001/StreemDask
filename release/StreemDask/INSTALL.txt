@@ -1,0 +1,8 @@
+﻿StreemDask portable Windows build
+
+1. Install the .NET 10 Desktop Runtime on the laptop if it is not installed.
+2. Extract this ZIP to a normal folder, such as C:\Apps\StreemDask.
+3. Open the StreemDask folder and double-click StreemDask.exe.
+4. To add a desktop shortcut, right-click StreemDask.exe and choose Send to > Desktop (create shortcut).
+
+Keep the whole folder together. The Assets folder contains the app icons.
