@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("StreemDask")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+11c5f966540ca5c0fffe905224309850f46cf13e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+dc58a9f796b668ab6fdecc872068eff121f3ff3a")]
 [assembly: System.Reflection.AssemblyProductAttribute("StreemDask")]
 [assembly: System.Reflection.AssemblyTitleAttribute("StreemDask")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
